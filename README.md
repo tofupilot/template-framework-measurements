@@ -1,8 +1,8 @@
-# TofuPilot Framework Measurements
+# Framework Measurements
 
 ![Cover](cover.png)
 
-Two-phase TofuPilot Framework procedure that records measurements and validates them against limits.
+Capture and validate with pass/fail criteria.
 
 ## What's Inside
 
@@ -11,9 +11,13 @@ Two-phase TofuPilot Framework procedure that records measurements and validates 
 - `phases/measure_temperature.py`: records ambient temperature (20–30 °C)
 - `pyproject.toml`: uv-managed Python project
 
-## Use This Template
+## Get Started
 
-Clone it from the **New Procedure** flow in TofuPilot. TofuPilot creates the repository in your account, links a procedure, builds the first deployment, and pushes it to a station.
+1. Sign up for a free TofuPilot account at [tofupilot.app](https://www.tofupilot.app/auth/signup).
+2. Open the **New Procedure** flow in the dashboard and clone this template.
+3. Follow the dashboard's instructions to set up a station and run the procedure.
+
+For deeper guides, see the [TofuPilot docs](https://www.tofupilot.com/docs/framework).
 
 ## Structure
 
@@ -26,13 +30,3 @@ Clone it from the **New Procedure** flow in TofuPilot. TofuPilot creates the rep
 ├── pyproject.toml
 └── README.md
 ```
-
-## Key Concepts
-
-- **Measurements**: named values with units (V, °C, A, …)
-- **Validators**: declare expected ranges with operators (`>=`, `<=`)
-- **Outcome**: a phase passes when every validator passes
-
-## Next Steps
-
-See the [TofuPilot guides](https://www.tofupilot.com/guides) for more templates.
